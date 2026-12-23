@@ -709,6 +709,15 @@ function themeConfig($form)
     );
     $form->addInput($overtimeApiToken);
 
+    $packageApiToken = new \Typecho\Widget\Helper\Form\Element\Text(
+        'packageApiToken',
+        null,
+        null,
+        _t('取件提醒接口密钥'),
+        _t('设置至少 24 位随机字符并保存；调用 /api/package 时使用 Authorization: Bearer 此密钥。不要公开分享。')
+    );
+    $form->addInput($packageApiToken);
+
     $overtimePagePassword = new \Typecho\Widget\Helper\Form\Element\Password(
         'overtimePagePassword',
         null,

@@ -16,6 +16,10 @@ if (is_string($requestPath) && rtrim($requestPath, '/') === '/api/overtime') {
     require __DIR__ . '/api/overtime.php';
     exit;
 }
+if (is_string($requestPath) && rtrim($requestPath, '/') === '/api/package') {
+    require __DIR__ . '/api/package.php';
+    exit;
+}
 if (is_string($requestPath) && rtrim($requestPath, '/') === '/api/moments') {
     require __DIR__ . '/api/moments.php';
     exit;
